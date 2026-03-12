@@ -39,9 +39,10 @@ The dataset `proj1.csv` consists of 14,797 records. Key variables analyzed inclu
 * **Data Integrity:** Replacing placeholder values (`99999`) with imputed data allowed for a more accurate calculation of mean and standard deviation for the population's financial gains.
 
 ## Repository Structure
-* `proj1.csv`: The census dataset.
-* `Paricharak_Aditya_Project1_RScript.R`: R script for cleaning, imputation, and EDA.
-* `Project_Report.pdf`: Comprehensive report detailing the findings and statistical tables.
+* `DataAndCode`: The file that contains the data set and the code used for EDA.
+* `proj1.csv`: The census dataset (inside `DataAndCode`).
+* `Paricharak_Aditya_Project1_RScript.R`: R script for cleaning, imputation, and EDA  (inside `DataAndCode`).
+* `Project_Report.pdf`: Comprehensive report detailing the findings and statistical tables and demonstrating discussions.
 
 ## Requirements
 To run the R script, install the following packages:
